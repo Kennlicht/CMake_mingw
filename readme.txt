@@ -17,7 +17,6 @@ The clangd extension of VSCode/VSCodium is set to
   ]
 
 
-
 Immer noch Probleme!
 
 Suche im Log nach:
@@ -27,3 +26,7 @@ Suche im Log nach:
 End of search list.
 
   https://clangd.llvm.org/guides/system-headers
+
+Die einfache(!) Lösung (das hat mich ca. einen Tag gekostet...):
+  set(CMAKE_CXX_STANDARD_INCLUDE_DIRECTORIES ${CMAKE_CXX_IMPLICIT_INCLUDE_DIRECTORIES})
+siehe https://www.p-hu.de/2023/12/20/why-doesnt-clangd-lsp-find-my-compilers-system-headers/
