@@ -1,0 +1,9 @@
+{
+  // Clangd
+  "clangd.path": "c:\\DevTools\\CLangd\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--compile-commands-dir=${workspaceFolder}\\build\\",   // finde die richtige compile_commands.json
+    "--completion-style=detailed",
+    "--header-insertion=never"
+  ]
+}
